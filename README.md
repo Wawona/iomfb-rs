@@ -1,4 +1,4 @@
-# wwn-iomfb-rs
+# iomfb-rs
 
 MIT reconstruction of iOS **IOMobileFramebuffer**. Safe Rust, C ABI, and
 a Metal/IOSurface GPU path. No Apple IOMFB headers. No Apple source.
